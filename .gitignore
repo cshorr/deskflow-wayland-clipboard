@@ -1,0 +1,11 @@
+# Downloaded source code
+deskflow/
+libportal/
+
+# Build output and private libraries
+build/
+local/
+
+# Temporary files and logs
+*.log
+*.tmp
